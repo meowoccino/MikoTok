@@ -76,5 +76,3 @@ MikoTok consists of two components:
 ## 5. License
 
 MikoTok is licensed under the **MIT License**. Copyright (c) 2026 tomato_24.
-
-> *"Maintained by tomato_24. Gerald OS is operational. Please ensure the Technician doesn't kick the primary ethernet array."*
