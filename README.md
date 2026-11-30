@@ -21,7 +21,7 @@ MikoTok (`meowoccino.github.io/MikoTok`) is a Progressive Web App (PWA) built fo
 ### Features
 
 1. **Twitch Clip Browser:**
-   * Search, sort, and filter over 88,000 indexed CodeMiko clips by year (2020–2026) and view count.
+   * Search, sort, and filter over 90,000 indexed CodeMiko clips by year (2020–2026) and view count.
 2. **Auto-Live Stream & VOD Playback:**
    * Automatically detects when CodeMiko goes live and loads the active broadcast, or lists recent VODs when offline.
 3. **Gerald OS AI Chat:**
