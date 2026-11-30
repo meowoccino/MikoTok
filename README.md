@@ -1,4 +1,8 @@
-**Mobile-first Twitch clip browser, live stream & VOD player, and Gerald OS AI chat PWA for the CodeMiko community.**
+<div align="center">
+
+# MikoTok
+
+**Twitch clip browser, live stream/VOD player, and Gerald OS chat web app for the CodeMiko community.**
 
 [![Live App](https://img.shields.io/badge/Live_App-MikoTok-9146FF?style=flat&logo=twitch&logoColor=white)](https://meowoccino.github.io/MikoTok/)
 [![Vue.js](https://img.shields.io/badge/Vue.js-3-4FC08D?style=flat&logo=vuedotjs&logoColor=white)](https://vuejs.org/)
@@ -12,30 +16,28 @@
 
 ## 1. Overview & Features
 
-MikoTok (`meowoccino.github.io/MikoTok`) is a lightweight, serverless Progressive Web App built for mobile browsers. It brings CodeMiko's live stream, recent VODs, over 88,000 indexed clips, and an interactive **Gerald OS** AI chat into a single dark-mode interface.
+MikoTok (`meowoccino.github.io/MikoTok`) is a Progressive Web App (PWA) designed for phone screens. It puts CodeMiko's live stream, recent VODs, 88,000+ indexed clips, and the **Gerald OS** AI chatbot in one place.
 
-* **Twitch Clip Browser:** Search, sort, and filter 88,000+ indexed CodeMiko clips by year (2020–2026) and view count, featuring a highlighted **Clip of the Day** and native mobile scrolling.
-* **Auto-Live Stream & VODs:** Automatically detects when CodeMiko goes live to load the active broadcast, or lets you browse and play recent VODs when offline.
-* **Gerald OS AI Chat:** Interactive AI chatbot powered by Supabase Edge Functions featuring simulated system telemetry (CPU, memory, VRAM temperature) and dynamic prompt reactions.
-* **7TV Emote Integration (Gerald Chat):** Fetches global and channel-specific 7TV emotes with a built-in emote picker tray for use inside Gerald OS conversations.
-* **4x4 Event Grid:** Trigger 16 interactive events and minigames (such as *Boba Spill*, *Compile UE5*, *Scuffed Suit*, and *Mute Mic*) that dynamically override Gerald's state and responses.
+* **Twitch Clip Browser:** Search, sort, and filter over 88,000 indexed CodeMiko clips by year (2020–2026) and view count, with a highlighted **Clip of the Day**.
+* **Live Stream & VODs:** Switches to the live broadcast automatically when CodeMiko goes live, or lists recent VODs when offline.
+* **Gerald OS Chat:** AI chatbot powered by Supabase Edge Functions with simulated hardware stats (CPU, RAM, VRAM temp) that reacts to triggered events.
+* **7TV Emotes (Gerald Chat):** Loads global and channel 7TV emotes with a picker tray for Gerald OS messages.
+* **4x4 Event Grid:** 16 triggerable events and minigames (*Boba Spill*, *Compile UE5*, *Scuffed Suit*, *Mute Mic*, etc.) that change Gerald's mood and replies.
 
 ---
 
 ## 2. Install as a PWA
 
-MikoTok installs directly to your home screen without an app store:
-
-* **Android (Chrome):** Open [meowoccino.github.io/MikoTok](https://meowoccino.github.io/MikoTok/) in Chrome, tap the three-dot menu in the top-right corner, and select **Add to Home screen** (or **Install app**).
-* **iOS (Safari):** Open [meowoccino.github.io/MikoTok](https://meowoccino.github.io/MikoTok/) in Safari, tap the **Share** icon in the bottom bar, and select **Add to Home Screen**.
+* **Android (Chrome):** Open [meowoccino.github.io/MikoTok](https://meowoccino.github.io/MikoTok/) in Chrome, tap the three-dot menu in the top-right corner, and tap **Add to Home screen** (or **Install app**).
+* **iOS (Safari):** Open [meowoccino.github.io/MikoTok](https://meowoccino.github.io/MikoTok/) in Safari, tap the **Share** button at the bottom, and tap **Add to Home Screen**.
 
 ---
 
 ## 3. Tech Stack
 
 * **Frontend:** HTML5, CSS3, Vue.js 3 (CDN)
-* **Backend & Database:** Supabase (PostgreSQL, Edge Functions, `pg_cron` scheduled jobs)
-* **External APIs:** Twitch Helix API, 7TV CDN, DecAPI
+* **Backend & Database:** Supabase (PostgreSQL, Edge Functions, `pg_cron` jobs)
+* **APIs:** Twitch Helix API, 7TV CDN, DecAPI
 
 ---
 
@@ -45,11 +47,11 @@ MikoTok installs directly to your home screen without an app store:
    ```bash
    git clone [https://github.com/meowoccino/MikoTok.git](https://github.com/meowoccino/MikoTok.git)
    ```
-2. Open `app.js` and set your Supabase project URL and anon key:
+2. Open `app.js` and add your Supabase URL and anon key:
    ```javascript
    const sbClient = supabase.createClient('YOUR_SUPABASE_URL', 'YOUR_PUBLISHABLE_ANON_KEY');
    ```
-3. Deploy the `gerald-chat` Supabase Edge Function to handle AI chat completions.
+3. Deploy the `gerald-chat` Supabase Edge Function to handle chat requests.
 4. Open the app, tap the **MikoTok logo** in the header to open the Admin Panel, sign in, and save your Twitch API credentials.
 
 ---
@@ -61,4 +63,16 @@ MikoTok installs directly to your home screen without an app store:
 * **Kick:** [kick.com/codemiko](https://kick.com/codemiko)
 * **Discord:** [discord.gg/codemiko](https://discord.gg/codemiko)
 * **Throne:** [throne.com/codemiko](https://throne.com/codemiko)
-* **X (Twitter):** [twitter.com/codemiko](
+* **X (Twitter):** [twitter.com/codemiko](https://twitter.com/codemiko)
+* **TikTok:** [tiktok.com/@codemiko](https://www.tiktok.com/@codemiko)
+* **Instagram:** [instagram.com/thecodemiko](https://www.instagram.com/thecodemiko/)
+* **Threads:** [threads.net/@thecodemiko](https://www.threads.net/@thecodemiko)
+* **Fanfix:** [app.fanfix.io/@codeyuna](https://app.fanfix.io/@codeyuna)
+* **Snapchat:** [snapchat.com/add/codemiko](https://www.snapchat.com/add/codemiko)
+* **Facebook:** [facebook.com/codemikoofficial](https://www.facebook.com/codemikoofficial)
+
+---
+
+## 6. License
+
+MIT License — Copyright (c) 2026 tomato_24.
