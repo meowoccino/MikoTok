@@ -13,7 +13,7 @@
 
 ## 1. Overview & Features
 
-MikoTok (`meowoccino.github.io/MikoTok`) is a Progressive Web App (PWA) built for the CodeMiko community. It combines a searchable archive of over 88,000 Twitch clips, live stream and VOD playback, and an AI chatbot (**Gerald OS**) with 7TV emote support in a single dark-mode web app.
+MikoTok (`meowoccino.github.io/MikoTok`) is a Progressive Web App (PWA) built for the CodeMiko community. It brings CodeMiko's live stream, recent VODs, over 88,000 indexed clips, and the **Gerald OS** AI chatbot into a single dark-mode web app.
 
 * **Live App:** [meowoccino.github.io/MikoTok](https://meowoccino.github.io/MikoTok/)
 * **Platforms:** Android (Chrome), iOS (Safari), and desktop browsers
@@ -76,3 +76,5 @@ MikoTok consists of two components:
 ## 5. License
 
 MikoTok is licensed under the **MIT License**. Copyright (c) 2026 tomato_24.
+
+> *"Maintained by tomato_24. Gerald OS is operational. Please ensure the Technician doesn't kick the primary ethernet array."*
