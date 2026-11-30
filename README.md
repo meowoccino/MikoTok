@@ -63,7 +63,7 @@ MikoTok consists of two components:
 ### Running Locally
 
 1. Clone the repository:
-   ```bash
+   ```
    git clone [https://github.com/meowoccino/MikoTok.git](https://github.com/meowoccino/MikoTok.git)
    ```
 2. Open `app.js` and configure your Supabase project credentials:
@@ -76,3 +76,5 @@ MikoTok consists of two components:
 ## 5. License
 
 MikoTok is licensed under the **MIT License**. Copyright (c) 2026 tomato_24.
+
+> *"Maintained by tomato_24. Gerald OS is operational. Please ensure the Technician doesn't kick the primary ethernet array."*
