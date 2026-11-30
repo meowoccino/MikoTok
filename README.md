@@ -1,5 +1,3 @@
-# MikoTok
-
 Mobile-first Progressive Web App (PWA) built for the CodeMiko community. Combines live Twitch stream and VOD playback, a searchable Twitch clip browser, and an interactive AI chat interface (**Gerald OS**) with 7TV emote support.
 
 **Live App:** [meowoccino.github.io/MikoTok](https://meowoccino.github.io/MikoTok/)
