@@ -13,7 +13,7 @@
 
 ## 1. Overview & Features
 
-MikoTok (`meowoccino.github.io/MikoTok`) is a Progressive Web App (PWA) built for the CodeMiko community. It brings CodeMiko's live stream, recent VODs, over 88,000 indexed clips, and the **Gerald OS** AI chatbot into a single dark-mode web app.
+MikoTok (`meowoccino.github.io/MikoTok`) is a Progressive Web App (PWA) built for the CodeMiko community. It brings CodeMiko's live stream, recent VODs, over 90,000 indexed clips, and the **Gerald OS** AI chatbot into a single dark-mode web app.
 
 * **Live App:** [meowoccino.github.io/MikoTok](https://meowoccino.github.io/MikoTok/)
 * **Platforms:** Android (Chrome), iOS (Safari), and desktop browsers
