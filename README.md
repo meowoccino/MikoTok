@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="logo.png" alt="MikoTok" width="96" />
-
 # MikoTok
 
 **Mobile-first Twitch clip browser, live stream & VOD player, and Gerald OS AI chat PWA for the CodeMiko community.**
