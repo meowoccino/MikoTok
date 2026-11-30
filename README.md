@@ -1,6 +1,3 @@
-<div align="center">
-# MikoTok
-
 **Mobile-first Twitch clip browser, live stream & VOD player, and Gerald OS AI chat PWA for the CodeMiko community.**
 
 [![Live App](https://img.shields.io/badge/Live_App-MikoTok-9146FF?style=flat&logo=twitch&logoColor=white)](https://meowoccino.github.io/MikoTok/)
